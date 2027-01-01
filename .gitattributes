@@ -1,0 +1,6 @@
+# Store text files with LF line endings and check them out with LF on every
+# platform, whatever core.autocrlf is set to. Git detects which files are text.
+* text=auto eol=lf
+
+# The web copies are written by export.jl
+web/**/*.html linguist-generated=true -diff

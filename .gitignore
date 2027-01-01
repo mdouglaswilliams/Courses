@@ -1,0 +1,7 @@
+# Learners' own copies of the lessons
+my-*.jl
+# Pluto's backups
+*backup*.jl
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
