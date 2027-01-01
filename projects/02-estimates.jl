@@ -145,7 +145,7 @@ The time grows much more slowly, as the formula gives a larger project more peop
 
 ## 3. Look up the source
 
-Before you use somebody's numbers, look up where they come from. Here is why. The numbers in the table are the ones that Boehm published in 1981. But until this lesson was written, our model had another a for the utility: **2.0**, and not **3.0**. It was already like that in the program of 2011 that the model comes from, and nobody had noticed.
+Before you use somebody's numbers, look up where they come from. Here is why. The numbers in the table are the ones that Boehm published in 1981. But until this lesson was written, our model had another a for the utility: **2.0**, and not **3.0**. It was a typing mistake in the program of 2011 that the model comes from, and nobody had noticed. That program took the formulas from a textbook by Richard Fairley, who had them from Boehm.
 
 How much did it matter? With 2.0, a utility of 10,000 lines was 26 person-months of work and not 40. The time grew less, from 7.9 to 9.1 months. So the model gave such projects too few people.
 
@@ -295,7 +295,7 @@ That is 38,000 person-months, or more than 3,000 years for one person. This one 
 2. Is it better to do one project of 50,000 lines, or five of 10,000, one after the other? Compare the work and the time. What does the formula not know about that?
 3. Look for two finished projects of your own. Count their lines, guess the person-months, and compare them with the formula.
 
-**Sources:** B. W. Boehm, *Software Engineering Economics*, Prentice-Hall, 1981, for the formulas; and his article with the same title in *IEEE Transactions on Software Engineering*, SE-10(1), 1984, for how far off estimates are.
+**Sources:** B. W. Boehm, *Software Engineering Economics*, Prentice-Hall, 1981, for the formulas; his article with the same title in *IEEE Transactions on Software Engineering*, SE-10(1), 1984, for how far off estimates are; and R. E. Fairley, *Software Engineering Concepts*, McGraw-Hill, 1985, from which the model took the formulas.
 
 **Next:** now you know what a project asks for. In lesson 3, you find out what happens to it when it doesn't get that, and when people leave in the middle of the work. There, a project becomes a process, as in the first course: do its lessons 1, 3, 6 and 10 before you go on.
 """
