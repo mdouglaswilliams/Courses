@@ -108,3 +108,9 @@ julia --project=. test/runtests.jl 03
 julia --project=. test/runtests.jl rules/01
 julia --project=. export.jl simulation/03-bank-by-hand.jl
 ```
+
+## License
+
+Released under the MIT License. See [LICENSE.md](LICENSE.md).
+
+Some lessons adapt examples from [EventLoom](https://github.com/mdouglaswilliams/EventLoom.jl), [Retiform](https://github.com/mdouglaswilliams/Retiform.jl) and [SoftwareDevelopmentModel](https://github.com/mdouglaswilliams/SoftwareDevelopmentModel.jl), which have the same license. Their own license files name their authors.
