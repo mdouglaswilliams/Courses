@@ -435,6 +435,8 @@ md"""
 3. Make teller 2 an express till, for customers who need less than 5 minutes. Who gains, and who pays for it?
 4. Section 4 says that the order makes no difference to the mean, as long as nobody chooses by the minutes. Break that rule: in the bank with one queue, serve the shortest job first, with a `priority` from lesson 6. What happens to the mean, and to the longest wait?
 
+The two banks are a classic question. Edward C. Russell models them in examples 3 and 5 of *Building Simulation Models with SIMSCRIPT II.5* (CACI, 1999).
+
 **Next:** in this lesson, a customer who left ended the wait of another. In lesson 10, processes affect each other while they work: two ships in a harbor share the cranes, and each arrival slows down the other one.
 """
 

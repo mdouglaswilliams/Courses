@@ -502,6 +502,8 @@ It is the deadlock of lesson 6, with messages. That is why the harbor master mak
 3. What does the shortest stay cost the unluckiest ship? Compare the **longest** stay of a run, for one and for two berths, for both kinds of traffic.
 4. Now and then, a crane breaks down for 10 hours. Write a process that tells the harbor master so. Which messages do you need?
 
+The harbor is based on a model in Edward C. Russell, *Building Simulation Models with SIMSCRIPT II.5* (CACI, 1999), example 4. There, the ships are interrupted, as in section 2.
+
 **Next:** the cranes changed the speed of the work now and then. In lesson 11, it changes **all the time**: a cup of coffee cools, quickly at first and then more slowly, and an ingot heats up in a furnace.
 """
 
