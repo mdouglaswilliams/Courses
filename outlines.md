@@ -78,7 +78,7 @@ The sources name the files that a lesson starts from. "2020" is the material of 
 ### 10. Processes that talk to each other: a harbor *(written)*
 - **Goals:** let one process change another's work; do it by interrupting, and then by sending messages; compare the two.
 - **Exercises:** work out by hand when a ship finishes if a second one docks beside it; change a ship's cranes by interrupting it; write the harbor master's messages; check that both models agree; share any number of cranes, and find out what helps the harbor.
-- **Sources:** EventLoom `examples/Harbor-Model.jl`, `examples/Harbor-Model-Messages.jl`, `docs/src/manual/messages.md`.
+- **Sources:** EventLoom `examples/Harbor-Model.jl`, `examples/Harbor-Model-Messages.jl`, `docs/src/manual/messages.md`. The harbor is based on example 4 of Russell, *Building Simulation Models with SIMSCRIPT II.5*, 1999.
 
 ### 11. Continuous models: coffee, then a furnace *(written)*
 - **Goals:** describe a quantity that changes all the time; stop when it reaches a value; combine it with queues and arrivals.
