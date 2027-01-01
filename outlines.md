@@ -158,7 +158,7 @@ The reactor rules come from a teaching example of the 1980s, and the lesson says
 ### 2. Where the estimates come from, and how far to trust them *(written)*
 - **Goals:** know the COCOMO formulas behind the model; say how wrong an estimate can be, and improve it with one's own data; tell what a model assumes from what it shows.
 - **Exercises:** write the two formulas; double the size of a project; give a range instead of a number; correct the formula with five finished projects; tell what was assumed from what was shown.
-- **Sources:** SoftwareDevelopmentModel `src/project.jl`; Boehm's book of 1981, and his article of 1984.
+- **Sources:** SoftwareDevelopmentModel `src/project.jl`; Boehm's book of 1981, and his article of 1984; Fairley's book of 1985, from which the model took the formulas.
 
 ### 3. A project as a process *(written)*
 - **Goals:** describe a project as a process that asks for staff and waits for an answer; work out what is left when the staff changes; compare it with the model; say when more people make a project later.

@@ -67,8 +67,11 @@ end
         @test isempty(red_cells())
     end
     before = string(find_cell("show_day(").output.body)
-    set_control!(:another_day, 1)
-    @test string(find_cell("show_day(").output.body) != before
+    # Two random days have the same numbers about once in 200 times, so press the button up to five times
+    @test any(1:5) do press
+        set_control!(:another_day, press)
+        string(find_cell("show_day(").output.body) != before
+    end
     # The part-time tellers are the cheapest unless a customer is worth very little or very much
     for (i, value) in enumerate((2, 5, 10, 20, 50))
         set_control!(:value, i)
