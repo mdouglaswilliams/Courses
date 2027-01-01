@@ -1,0 +1,46 @@
+# Tests all of the lessons, on every push to main and every pull request.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# A new push to a branch cancels the runs still going for its earlier pushes
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Julia ${{ matrix.version }}, ${{ matrix.os }}
+    # julia-actions/cache deletes the job's older caches, which needs actions: write
+    permissions:
+      actions: write
+      contents: read
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        # The version that Manifest.toml is for, on each system, and the oldest one that Project.toml allows
+        version: ['1.13']
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        include:
+          - version: '1.11'
+            os: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: julia-actions/setup-julia@v3
+        with:
+          version: ${{ matrix.version }}
+      - uses: julia-actions/cache@v3
+      # As the README says for an earlier Julia
+      - name: Remove the manifest
+        if: matrix.version != '1.13'
+        run: rm Manifest.toml
+      - name: Install the packages
+        run: julia --project=. -e "using Pkg; Pkg.instantiate()"
+      - name: Test the lessons
+        run: julia --project=. test/runtests.jl
