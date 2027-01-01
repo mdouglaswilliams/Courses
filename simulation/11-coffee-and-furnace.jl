@@ -386,6 +386,8 @@ md"""
 3. The furnace isn't as busy as it was: an ingot comes only every 1.5 hours. How wrong is the simple model now? When is it good enough?
 4. Let only ingots into the furnace while it has at least 1,350 degrees. Do they get through faster, or does it only move the queue?
 
+Working continuously, with `@work_continuously`, goes back to the simulation language SIMSCRIPT II.5. Its extension for that is described in Abdel-Moaty M. Fayek, *Introduction to Combined Discrete-Continuous Simulation Using SIMSCRIPT II.5* (CACI, 2002).
+
 **Next:** the last lesson is a project. You get an airport with a security check, a few questions from the people who run it, and everything that you have learned. Nobody tells you which model to build.
 """
 
