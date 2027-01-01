@@ -16,44 +16,44 @@ All three courses are complete.
 
 | Lesson | File | Web page |
 |:--|:--|:--|
-| 1. Just enough Julia: heads in a row | `simulation/01-heads-in-a-row.jl` | [read](web/01-heads-in-a-row.html) |
-| 2. Time in steps: a falling and bouncing ball | `simulation/02-falling-ball.jl` | [read](web/02-falling-ball.html) |
-| 3. A bank by hand, then in code | `simulation/03-bank-by-hand.jl` | [read](web/03-bank-by-hand.html) |
-| 4. Inside an engine | `simulation/04-inside-an-engine.jl` | [read](web/04-inside-an-engine.html) |
-| 5. Events, and the bug when two happen at once | `simulation/05-events-at-once.jl` | [read](web/05-events-at-once.html) |
-| 6. Processes and resources | `simulation/06-processes-and-resources.jl` | [read](web/06-processes-and-resources.html) |
-| 7. Random arrivals, and customers who give up | `simulation/07-random-arrivals.jl` | [read](web/07-random-arrivals.html) |
-| 8. One run is not an answer | `simulation/08-one-run.jl` | [read](web/08-one-run.html) |
-| 9. One queue or several? | `simulation/09-one-queue-or-several.jl` | [read](web/09-one-queue-or-several.html) |
-| 10. Processes that talk to each other: a harbor | `simulation/10-harbor.jl` | [read](web/10-harbor.html) |
-| 11. Continuous models: coffee, then a furnace | `simulation/11-coffee-and-furnace.jl` | [read](web/11-coffee-and-furnace.html) |
-| 12. Project: airport security | `simulation/12-airport-security.jl` | [read](web/12-airport-security.html) |
+| 1. Just enough Julia: heads in a row | `simulation/01-heads-in-a-row.jl` | [read](https://mdouglaswilliams.github.io/Courses/01-heads-in-a-row.html) |
+| 2. Time in steps: a falling and bouncing ball | `simulation/02-falling-ball.jl` | [read](https://mdouglaswilliams.github.io/Courses/02-falling-ball.html) |
+| 3. A bank by hand, then in code | `simulation/03-bank-by-hand.jl` | [read](https://mdouglaswilliams.github.io/Courses/03-bank-by-hand.html) |
+| 4. Inside an engine | `simulation/04-inside-an-engine.jl` | [read](https://mdouglaswilliams.github.io/Courses/04-inside-an-engine.html) |
+| 5. Events, and the bug when two happen at once | `simulation/05-events-at-once.jl` | [read](https://mdouglaswilliams.github.io/Courses/05-events-at-once.html) |
+| 6. Processes and resources | `simulation/06-processes-and-resources.jl` | [read](https://mdouglaswilliams.github.io/Courses/06-processes-and-resources.html) |
+| 7. Random arrivals, and customers who give up | `simulation/07-random-arrivals.jl` | [read](https://mdouglaswilliams.github.io/Courses/07-random-arrivals.html) |
+| 8. One run is not an answer | `simulation/08-one-run.jl` | [read](https://mdouglaswilliams.github.io/Courses/08-one-run.html) |
+| 9. One queue or several? | `simulation/09-one-queue-or-several.jl` | [read](https://mdouglaswilliams.github.io/Courses/09-one-queue-or-several.html) |
+| 10. Processes that talk to each other: a harbor | `simulation/10-harbor.jl` | [read](https://mdouglaswilliams.github.io/Courses/10-harbor.html) |
+| 11. Continuous models: coffee, then a furnace | `simulation/11-coffee-and-furnace.jl` | [read](https://mdouglaswilliams.github.io/Courses/11-coffee-and-furnace.html) |
+| 12. Project: airport security | `simulation/12-airport-security.jl` | [read](https://mdouglaswilliams.github.io/Courses/12-airport-security.html) |
 
 ### Rules with Retiform
 
 | Lesson | File | Web page |
 |:--|:--|:--|
-| 1. Rules aren't `if` statements | `rules/01-rules-arent-ifs.jl` | [read](web/rules/01-rules-arent-ifs.html) |
-| 2. Facts, patterns and first rules | `rules/02-facts-and-patterns.jl` | [read](web/rules/02-facts-and-patterns.html) |
-| 3. Inside a small engine | `rules/03-small-engine.jl` | [read](web/rules/03-small-engine.html) |
-| 4. "No", "any" and "all" | `rules/04-no-any-all.jl` | [read](web/rules/04-no-any-all.html) |
-| 5. Taking control: the Towers of Hanoi | `rules/05-towers-of-hanoi.jl` | [read](web/rules/05-towers-of-hanoi.html) |
-| 6. Which rule runs next? | `rules/06-which-rule-next.jl` | [read](web/rules/06-which-rule-next.html) |
-| 7. Classes of facts | `rules/07-classes-of-facts.jl` | [read](web/rules/07-classes-of-facts.html) |
-| 8. Why Rete is fast | `rules/08-why-rete-is-fast.jl` | [read](web/rules/08-why-rete-is-fast.html) |
-| 9. Working backward from a question | `rules/09-working-backward.jl` | [read](web/rules/09-working-backward.html) |
-| 10. Project: diagnose a reactor | `rules/10-reactor.jl` | [read](web/rules/10-reactor.html) |
+| 1. Rules aren't `if` statements | `rules/01-rules-arent-ifs.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/01-rules-arent-ifs.html) |
+| 2. Facts, patterns and first rules | `rules/02-facts-and-patterns.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/02-facts-and-patterns.html) |
+| 3. Inside a small engine | `rules/03-small-engine.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/03-small-engine.html) |
+| 4. "No", "any" and "all" | `rules/04-no-any-all.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/04-no-any-all.html) |
+| 5. Taking control: the Towers of Hanoi | `rules/05-towers-of-hanoi.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/05-towers-of-hanoi.html) |
+| 6. Which rule runs next? | `rules/06-which-rule-next.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/06-which-rule-next.html) |
+| 7. Classes of facts | `rules/07-classes-of-facts.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/07-classes-of-facts.html) |
+| 8. Why Rete is fast | `rules/08-why-rete-is-fast.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/08-why-rete-is-fast.html) |
+| 9. Working backward from a question | `rules/09-working-backward.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/09-working-backward.html) |
+| 10. Project: diagnose a reactor | `rules/10-reactor.jl` | [read](https://mdouglaswilliams.github.io/Courses/rules/10-reactor.html) |
 
 ### Why are software projects late?
 
 | Lesson | File | Web page |
 |:--|:--|:--|
 | 1. Why are software projects late? | `notebook/teaching.jl` in SoftwareDevelopmentModel | [use](https://mdouglaswilliams.github.io/SoftwareDevelopmentModel.jl/): its sliders work in the browser |
-| 2. Where the estimates come from | `projects/02-estimates.jl` | [read](web/projects/02-estimates.html) |
-| 3. A project as a process | `projects/03-project-as-a-process.jl` | [read](web/projects/03-project-as-a-process.html) |
-| 4. A staffing policy as rules | `projects/04-policy-as-rules.jl` | [read](web/projects/04-policy-as-rules.html) |
-| 5. Joining the two engines | `projects/05-joining-the-engines.jl` | [read](web/projects/05-joining-the-engines.html) |
-| 6. Project: change the policy, and find out whether it helps | `projects/06-change-the-policy.jl` | [read](web/projects/06-change-the-policy.html) |
+| 2. Where the estimates come from | `projects/02-estimates.jl` | [read](https://mdouglaswilliams.github.io/Courses/projects/02-estimates.html) |
+| 3. A project as a process | `projects/03-project-as-a-process.jl` | [read](https://mdouglaswilliams.github.io/Courses/projects/03-project-as-a-process.html) |
+| 4. A staffing policy as rules | `projects/04-policy-as-rules.jl` | [read](https://mdouglaswilliams.github.io/Courses/projects/04-policy-as-rules.html) |
+| 5. Joining the two engines | `projects/05-joining-the-engines.jl` | [read](https://mdouglaswilliams.github.io/Courses/projects/05-joining-the-engines.html) |
+| 6. Project: change the policy, and find out whether it helps | `projects/06-change-the-policy.jl` | [read](https://mdouglaswilliams.github.io/Courses/projects/06-change-the-policy.html) |
 
 ## Start a lesson
 
@@ -82,7 +82,7 @@ To end, press Ctrl+C in the terminal.
 
 ## Only read
 
-The web pages in the tables need an internet connection, but no Julia. Their exercises and the controls marked “only in Pluto” don't work there, even if you have Julia, but you can open the solutions. The playbacks in lessons 2, 9, 11 and 12 of the first course and in lesson 5 of the second do work.
+The [web pages](https://mdouglaswilliams.github.io/Courses/) in the tables need an internet connection, but no Julia. Their exercises and the controls marked “only in Pluto” don't work there, even if you have Julia, but you can open the solutions. The playbacks in lessons 2, 9, 11 and 12 of the first course and in lesson 5 of the second do work.
 
 ## For authors
 
@@ -98,6 +98,7 @@ The web pages in the tables need an internet connection, but no Julia. Their exe
 | `tools.jl` | the boxes, hidden solutions and charts that all lessons share |
 | `test/` | does each lesson untouched, with wrong answers, and with the solutions, and compares the numbers in the text with the model's |
 | `export.jl` | writes the web page |
+| `web/` | the web pages. GitHub publishes them when a push to `main` changes them. `index.html` is the front page, and is written by hand |
 
 Lesson 7 of the second course needs `@class`, which came after Retiform 0.5.0. Until there is a newer release, `Manifest.toml` takes Retiform from a commit on GitHub (`1f705ec`). The third course needs SoftwareDevelopmentModel, which isn't a registered package, so it comes from GitHub as well (`40990a0`). `Project.toml` names both commits.
 

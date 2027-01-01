@@ -4,3 +4,5 @@
 
 # The web copies are written by export.jl
 web/**/*.html linguist-generated=true -diff
+# except the front page
+web/index.html linguist-generated=false diff
